@@ -1,3 +1,17 @@
+//Key	Action
+F	🍕 Feed Bubble
+P	💖 Give headpats
+G	🎮 Play
+S	😴 Sleep
+M	🎲 Mini-game
+I	📊 Show statistics
+T	💬 Make Bubble talk
+C	🎯 Make Bubble change destination
+ESC	✖ Close Bubble//
+
+
+
+
 import tkinter as tk
 import random
 import json
